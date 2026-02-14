@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine || anjay co</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&family=Bebas+Neue&family=Julius+Sans+One&family=Kaisei+HarunoUmi&family=Mountains+of+Christmas:wght@400;700&family=Playwrite+IN:wght@100..400&family=Playwrite+MX+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&family=Bebas+Neue&family=Cormorant+Upright:wght@300;400;500;600;700&family=Julius+Sans+One&family=Kaisei+HarunoUmi&family=Mountains+of+Christmas:wght@400;700&family=Playwrite+IN:wght@100..400&family=Playwrite+MX+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@latest/dist/flowbite.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<style>
+    .font1 {
+        font-family: "Playwrite IN", cursive;
+        font-optical-sizing: auto;
+        font-weight: 20px;
+        font-style: normal;
+    }
+
+    .font2 {
+        font-family: "Cormorant Upright", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .sect1 {
+        background-color: #FDEDED;
+        color: #620725;
+        border-bottom-left-radius: 120px;
+        border-bottom-right-radius: 120px;
+    }
+
+    .btn-letter {
+        position: absolute;
+        top: 60%;
+        align-items: center;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    @media (max-width: 1024px) {
+        .btn-letter {
+            top: 18%;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .btn-letter {
+            top: 15%;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .btn-letter {
+            top: 30%;
+        }
+    }
+
+    .bg-blur {
+        background-color: #E2D5CA;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-radius: 20px;
+    }
+
+    #letter {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #letter.hidden {
+        display: none;
+    }
+
+    .footer {
+        border-top-left-radius: 50px;
+        border-top-right-radius: 50px;
+    }
+</style>
+
+<body class="bg-[#620725] pt-0">
+
+      <!-- <div class="bg-[#620725] text-white p-2 text-center">#620725</div>
+    <div class="bg-[#910D2B] text-white p-2 text-center">#910D2B</div>
+    <div class="bg-[#A15668] text-white p-2 text-center">#A15668</div>
+    <div class="bg-[#C65060] text-white p-2 text-center">#C65060</div>
+    <div class="bg-[#EEADAE] p-2 text-center">#EEADAE</div>
+    <div class="bg-[#E2D5CA] p-2 text-center">#E2D5CA</div> -->
+
+    <div id="toast"
+        class="bg-blur fixed top-4 right-4 flex items-center w-full max-w-xs p-4 text-body rounded-[20px] shadow-lg z-50 animate-slide-in"
+        role="alert" data-aos="fade-left" data-aos-delay="2000">
+        <div class="flex">
+            <img class="w-8 h-8 rounded-full" src="img/junet.png" />
+            <div class="ms-3 text-sm font-normal">
+                <span class="text-xl font2 font-bold text-[#620725]">Junet ni bos</span>
+                <div class="font2 text-lg font-semibold mb-3 mt-1">pencet tu yg bulet bulet biar bisa liat surat <span
+                        class="font1 text-sm text-[#620725]">cintah...</span></div>
+            </div>
+            <button type="button"
+                class="absolute top-2 end-2 ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none"
+                data-dismiss-target="#toast" aria-label="Close">
+                <span class="sr-only">Close</span>
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M6 18 17.94 6M18 18 6.06 6" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <section class="sect1 container mx-auto px-4 py-20 text-center items-center relative pb-20 shadow-lg mb-[40rem] sm:mb-[37rem] md:mb-[30rem] lg:mb-[25rem]">
+        <h1 class="font1 text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl py-5 sm:py-5 md:py-6 lg:py-10">Happy
+            Valentine</h1>
+        <button data-modal-target="letter" data-modal-toggle="letter"
+            class="absolute left-1/2 -translate-x-1/2 bottom-0 translate-y-1/2 px-8 py-3 text-white rounded-full transition z-10">
+            <img class="w-20 sm:w-30 md:w-30 lg:w-40" src="img/lilin.png" alt="">
+        </button>
+    </section>
+
+    <div id="letter" data-modal-backdrop="static" tabindex="-1" aria-hidden="true"
+        class="hidden fixed top-0 right-0 left-0 bottom-0 z-50 w-full h-full bg-black bg-opacity-60 transition-all duration-300">
+        <div class="relative p-4 w-full max-w-4xl max-h-[90vh] m-auto">
+            <button type="button"
+                class="absolute -top-3 -right-3 z-50 text-white bg-[#620725] hover:bg-[#8B0A33] rounded-full text-sm w-12 h-12 inline-flex justify-center items-center shadow-xl transition-all hover:scale-110"
+                data-modal-hide="letter">
+                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                        d="M6 18 17.94 6M18 18 6.06 6" />
+                </svg>
+                <span class="sr-only">Close modal</span>
+            </button>
+
+            <div class="relative rounded-2xl overflow-hidden transition-all duration-300 ease-out">
+                <div class="relative w-full">
+                    <img src="img/letter.png" alt="Letter" class="w-full h-auto object-contain">
+                    <div
+                        class="absolute inset-0 flex flex-col items-center justify-center px-20 sm:px-20 md:px-30 lg:px-40 py-8">
+                        <h2
+                            class="font2 text-[#620725] text-[9px] sm:text-sm md:text-base lg:text-lg xl:text-2xl mb-0 sm:mb-3 font-semibold leading-relaxed text-center max-w-2xl">
+                            This Valentine’s Day reminds me that <span class="bg-[#620725] text-white"> true love
+                            </span> is not about fleeting feelings, but
+                            about patience, kindness, and faithfulness as <span class="bg-[#620725] text-white">God
+                                teaches us</span>.
+                        </h2>
+                        <div class="w-0 lg:w-40 h-0.5 bg-[#620725] opacity-30 mb-0 sm:mb-3"></div>
+                        <img class="w-6 sm:w-30 md:w-20 lg:w-20" src="img/gift.png" alt="">
+                        <p
+                            class="font2 font-bold text-[#620725] text-[10px] sm:text-xl md:text-xl lg:text-lg text-center leading-tight">
+                            Love is patient, love is kind. It does not envy, it does not boast, it is not proud.
+                        </p>
+                        <p class="font1 text-[8px] sm:text-xs md:text-xl lg:text-xs bg-[#620725] text-white px-2">1
+                            Corinthians 13 : 4</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer bottom-0 left-0 w-full bg-[#910D2B] text-white py-4 text-center text-sm" data-aos="fade-up">
+        <p class="font1 absolute left-1/2 -translate-x-1/2 bottom-0 -translate-y-3 px-8 py-3 text-white rounded-full transition z-10 text-4xl sm:text-4xl md:text-4xl lg:text-5xl">jnt c</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+
+</html>
